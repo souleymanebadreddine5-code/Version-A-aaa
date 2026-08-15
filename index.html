@@ -603,10 +603,10 @@ const uid = () => Math.random().toString(36).slice(2, 9);
 const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('on'), 2400); };
 
 /* ---------- CONFIG créateur ---------- */
-const CONFIG = const CONFIG = {
+const CONFIG = {
   "pay": {
     "trial": "https://buy.stripe.com/fZu4gz5mO4Os5WR1003cc04",
-    "one": "https://buy.stripe.com/8x200j02u2Gk1GB3883cc03",
+    "one": "https://buy.stripe.com/cNi14n02u2Gk84Z7oo3cc05",
     "turnkey": "https://buy.stripe.com/dRmdR9aH80yc70V4cc3cc02",
     "life": "https://buy.stripe.com/5kQ3cv2aCa8MdpjaAA3cc01",
     "tip": "https://buy.stripe.com/9B67sLeXo80Efxr4cc3cc00"
@@ -615,7 +615,7 @@ const CONFIG = const CONFIG = {
     "ATELIER-VIE-2026"
   ],
   "dev": "NEMAUS30",
-  "serveur": ""
+  "serveur": "https://atelier-licences.souleymanebadreddine5.workers.dev"
 };
 /* ---------- NATURES ---------- */
 const NAT = {
